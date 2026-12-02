@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F1F5F9">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="22dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="OPERATING MODE"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:textColor="#17324D"
+            android:layout_marginBottom="12dp"/>
+
+        <Button
+            android:id="@+id/btnAuto"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:text="AUTO MODE"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#12834C"
+            android:layout_marginBottom="8dp"/>
+
+        <Button
+            android:id="@+id/btnManual"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:text="MANUAL MODE"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#2563EB"
+            android:layout_marginBottom="25dp"/>
+
+        <ProgressBar
+            android:id="@+id/progressBar1"
+            style="?android:attr/progressBarStyleHorizontal"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:visibility="invisible"/>
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:id="@+id/progressbartext"
+            android:text="progress text"
+            android:visibility="invisible"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="LED CONTROL"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:textColor="#17324D"
+            android:layout_marginBottom="12dp"/>
+
+        <Button
+            android:id="@+id/led1"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:text="Chambre 1 - OFF"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#6951A1"
+            android:layout_marginBottom="8dp"/>
+
+        <Button
+            android:id="@+id/led2"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:text="Chambre 2 - OFF"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#6951A1"
+            android:layout_marginBottom="8dp"/>
+
+        <Button
+            android:id="@+id/led3"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:text="Chambre 3 - OFF"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#6951A1"
+            android:layout_marginBottom="8dp"/>
+
+        <Button
+            android:id="@+id/led4"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:text="Chambre 4 - OFF"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#6951A1"/>
+
+        <ProgressBar
+            android:id="@+id/progressBar3"
+            style="?android:attr/progressBarStyleHorizontal"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:visibility="invisible"/>
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:id="@+id/progresstext"
+            android:text="progress_allumer"
+            android:visibility="invisible"/>
+
+    </LinearLayout>
+</ScrollView>
